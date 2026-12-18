@@ -215,3 +215,8 @@ Idempotency keys are stored in **temporary** ledger storage (~24 h TTL), mirrori
 the Redis-based deduplication in the off-chain service. D
 
 /* … truncated 7291 chars — edit only what you need near the top … */
+
+## Handsoff notes
+
+<!-- handsoff-issue-546 -->
+- #546: COST_MODEL.md numbers no longer match resource_baseline.toml
